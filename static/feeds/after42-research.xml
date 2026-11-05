@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>After42 research feed</title>
+    <link>https://after42.org/research/</link>
+    <description>Unofficial feed of After42's research articles. The research listing has no per-item dates, so publication dates come from each article's citation metadata. Titles and links belong to After42.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 05 Nov 2026 15:03:20 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <generator>HomemadeRSS</generator>
+    <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+    <atom:link href="https://shkku.github.io/feeds/after42-research.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Can AI Propose Interesting Research Questions?</title>
+      <link>https://after42.org/research/can-ai-propose-interesting-research-questions/</link>
+      <guid isPermaLink="true">https://after42.org/research/can-ai-propose-interesting-research-questions/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Research</category>
+    </item>
+  </channel>
+</rss>

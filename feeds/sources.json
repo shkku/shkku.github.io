@@ -39,5 +39,18 @@
     "source_url": "https://davidckrakauer.com/papers",
     "rss_url": "https://davidckrakauer.com/artifacts/category/papers?format=rss",
     "required_category": "papers"
+  },
+  {
+    "id": "after42-research",
+    "kind": "after42_research",
+    "title": "After42 research feed",
+    "description": "Unofficial feed of After42's research articles. The research listing has no per-item dates, so publication dates come from each article's citation metadata. Titles and links belong to After42.",
+    "source_url": "https://after42.org/research/",
+    "category": "Research",
+    "selectors": {
+      "item": ".post-list .post-item",
+      "title": "h3 a[href]",
+      "link": "h3 a[href]"
+    }
   }
 ]

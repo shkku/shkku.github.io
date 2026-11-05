@@ -7,6 +7,7 @@ This repository serves both the normal Hugo blog and independent RSS feeds throu
 - Swarma articles and papers: <https://shkku.github.io/feeds/pattern-swarma.xml>
 - Michael Levin publications: <https://shkku.github.io/feeds/michael-levin-publications.xml>
 - David Krakauer papers: <https://shkku.github.io/feeds/david-krakauer-papers.xml>
+- After42 research: <https://shkku.github.io/feeds/after42-research.xml>
 - Blog: <https://shkku.github.io/blog/>
 - Blog RSS: <https://shkku.github.io/blog/index.xml>
 
@@ -91,6 +92,12 @@ Entries link to the listed PDF/publisher/book URL, or to the bibliography's year
 `david-krakauer-papers.xml` follows the papers category on <https://davidckrakauer.com/papers> through the publisher's native RSS endpoint: <https://davidckrakauer.com/artifacts/category/papers?format=rss>. The generic `/artifacts` feed also includes interviews and essays; the hosted feed validates the `papers` category to keep those out.
 
 The native feed exposes its latest 20 entries (the HTML papers page currently shows 30). The initial hosted feed therefore has 20 recent papers. Scheduled refreshes retain collected entries as they fall out of that native window, subject to the shared cache/snapshot retention limits above. The source's original RSS identifiers and posting dates are preserved, and entries are sorted newest first. These posting dates are the website's dates, not independently verified journal publication dates. The six-hour polling and last-successful fallback are shared with the other feeds.
+
+## After42 scope
+
+`after42-research.xml` follows the research listing on <https://after42.org/research/>. The listing itself has no per-item dates, so the collector reads each linked article's `citation_publication_date` meta tag and treats date-only values as midnight UTC. Titles come from the listing's post headings, with the inline brand wordmark removed. The current listing is a single page and contained one article when the feed was added on 2026-11-05; an optional `selectors.next` is supported if the site later adds pagination.
+
+The feed is unofficial, and all titles, links and dates belong to After42. Entries use the original article URL as their RSS GUID.
 
 ## Keep blogging
 

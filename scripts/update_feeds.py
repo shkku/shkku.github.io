@@ -154,6 +154,59 @@ def collect_html(source: dict, fetch_page=fetch) -> list[Item]:
     raise ValueError("Pagination exceeded 50 pages")
 
 
+def collect_after42(source: dict, fetch_page=fetch) -> list[Item]:
+    """After42's listing omits dates; read each article's citation metadata."""
+    selectors = source["selectors"]
+    current = http_url(source["source_url"])
+    origin = urlsplit(current)
+    seen_pages: set[str] = set()
+    items: dict[str, Item] = {}
+    article_dates: dict[str, datetime] = {}
+    for _ in range(50):
+        if current in seen_pages:
+            raise ValueError(f"Pagination loop at {current}")
+        seen_pages.add(current)
+        soup = BeautifulSoup(fetch_page(current), "html.parser")
+        cards = soup.select(selectors["item"])
+        if not cards:
+            raise ValueError(f"No After42 research cards at {current}; check selectors")
+        for card in cards:
+            title_node = card.select_one(selectors["title"])
+            link = card.select_one(selectors["link"])
+            if title_node is None or link is None or not link.get("href"):
+                raise ValueError(f"Incomplete After42 research card at {current}")
+            for brand in title_node.select(".brand-wordmark"):
+                brand.decompose()
+            title = re.sub(r"^[:\s]+", "", title_node.get_text(" ", strip=True))
+            if not title:
+                raise ValueError(f"Empty After42 research title at {current}")
+            url = http_url(urljoin(current, link["href"]))
+            if url not in article_dates:
+                article = BeautifulSoup(fetch_page(url), "html.parser")
+                date_meta = source.get("date_meta", "citation_publication_date")
+                date_node = article.select_one(f'meta[name="{date_meta}"]')
+                if date_node is None or not date_node.get("content"):
+                    raise ValueError(f"After42 article has no publication date: {url}")
+                article_dates[url] = datetime.strptime(
+                    date_node["content"].strip(), source.get("date_format", "%Y/%m/%d")
+                ).replace(tzinfo=timezone.utc)
+            item = Item(title, url, article_dates[url],
+                        (source["category"],) if source.get("category") else ())
+            if url in items and items[url] != item:
+                raise ValueError(f"Conflicting After42 research entry: {url}")
+            items[url] = item
+        next_link = soup.select_one(selectors["next"]) if selectors.get("next") else None
+        if not next_link:
+            return sorted(items.values(), key=item_sort_key, reverse=True)
+        if not next_link.get("href"):
+            raise ValueError("Pagination link has no href")
+        current = http_url(urljoin(current, next_link["href"]))
+        parts = urlsplit(current)
+        if (parts.scheme, parts.netloc, parts.path) != (origin.scheme, origin.netloc, origin.path):
+            raise ValueError(f"Pagination left the source listing: {current}")
+    raise ValueError("Pagination exceeded 50 pages")
+
+
 def collect_pattern(source: dict, request_json=fetch_json, now=None) -> list[Item]:
     """Pattern's public articles and curated Complexity/AI+Science papers."""
     page_size = source.get("articles_page_size", 50)
@@ -285,6 +338,8 @@ def collect(source: dict, fetch_page=None) -> list[Item]:
     kind = source.get("kind", "html_listing")
     if kind == "html_listing":
         return collect_html(source, fetch_page or fetch)
+    if kind == "after42_research":
+        return collect_after42(source, fetch_page or fetch)
     if kind == "pattern":
         return collect_pattern(source, fetch_page or fetch_json)
     if kind == "levin_publications":

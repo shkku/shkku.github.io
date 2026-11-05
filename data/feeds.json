@@ -42,5 +42,16 @@
     "status": "ok",
     "last_successful": "2026-10-26T14:39:42+00:00",
     "items": 20
+  },
+  {
+    "id": "after42-research",
+    "title": "After42 research feed",
+    "source_url": "https://after42.org/research/",
+    "description": "Unofficial feed of After42's research articles. The research listing has no per-item dates, so publication dates come from each article's citation metadata. Titles and links belong to After42.",
+    "url": "/feeds/after42-research.xml",
+    "last_checked": "2026-11-05T15:03:20+00:00",
+    "status": "ok",
+    "last_successful": "2026-11-05T15:03:20+00:00",
+    "items": 1
   }
 ]
