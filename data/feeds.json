@@ -53,5 +53,16 @@
     "status": "ok",
     "last_successful": "2026-11-05T15:03:20+00:00",
     "items": 1
+  },
+  {
+    "id": "anthropic-alignment",
+    "title": "Anthropic Alignment Science Blog feed",
+    "source_url": "https://alignment.anthropic.com/",
+    "description": "Unofficial feed of Anthropic's Alignment Science Blog, including both research notes and papers. The listing groups entries by month and year, so RSS dates use the 1st of each publication month at midnight UTC as sorting placeholders. Titles and links belong to Anthropic.",
+    "url": "/feeds/anthropic-alignment.xml",
+    "last_checked": "2026-12-04T23:13:26+00:00",
+    "status": "ok",
+    "last_successful": "2026-12-04T23:13:26+00:00",
+    "items": 95
   }
 ]

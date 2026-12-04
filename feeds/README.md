@@ -8,6 +8,7 @@ This repository serves both the normal Hugo blog and independent RSS feeds throu
 - Michael Levin publications: <https://shkku.github.io/feeds/michael-levin-publications.xml>
 - David Krakauer papers: <https://shkku.github.io/feeds/david-krakauer-papers.xml>
 - After42 research: <https://shkku.github.io/feeds/after42-research.xml>
+- Anthropic Alignment Science Blog: <https://shkku.github.io/feeds/anthropic-alignment.xml>
 - Blog: <https://shkku.github.io/blog/>
 - Blog RSS: <https://shkku.github.io/blog/index.xml>
 
@@ -98,6 +99,14 @@ The native feed exposes its latest 20 entries (the HTML papers page currently sh
 `after42-research.xml` follows the research listing on <https://after42.org/research/>. The listing itself has no per-item dates, so the collector reads each linked article's `citation_publication_date` meta tag and treats date-only values as midnight UTC. Titles come from the listing's post headings, with the inline brand wordmark removed. The current listing is a single page and contained one article when the feed was added on 2026-11-05; an optional `selectors.next` is supported if the site later adds pagination.
 
 The feed is unofficial, and all titles, links and dates belong to After42. Entries use the original article URL as their RSS GUID.
+
+## Anthropic Alignment Science Blog scope
+
+`anthropic-alignment.xml` follows the articles listing (`.toc`) on <https://alignment.anthropic.com/>, including both research notes (`Note`) and papers (`Paper`), whether hosted on `alignment.anthropic.com` or linked externally (such as `anthropic.com/research` or `arxiv.org`). Links in the separate “About the Alignment Science Blog” section are excluded.
+
+The listing groups entries under month-and-year headings without day-of-month precision, so RSS `pubDate` values use the 1st of each publication month at midnight UTC as sorting placeholders. Ordering within the same month does not imply a known publication sequence. The initial live scrape on 2026-12-05 returned 95 unique entries (74 notes and 21 papers).
+
+The feed is unofficial, and all titles, links and dates belong to Anthropic. Entries use the original article URL as their RSS GUID.
 
 ## Keep blogging
 

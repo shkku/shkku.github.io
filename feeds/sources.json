@@ -52,5 +52,12 @@
       "title": "h3 a[href]",
       "link": "h3 a[href]"
     }
+  },
+  {
+    "id": "anthropic-alignment",
+    "kind": "anthropic_alignment",
+    "title": "Anthropic Alignment Science Blog feed",
+    "description": "Unofficial feed of Anthropic's Alignment Science Blog, including both research notes and papers. The listing groups entries by month and year, so RSS dates use the 1st of each publication month at midnight UTC as sorting placeholders. Titles and links belong to Anthropic.",
+    "source_url": "https://alignment.anthropic.com/"
   }
 ]

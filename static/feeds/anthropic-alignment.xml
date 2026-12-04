@@ -1,0 +1,679 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Anthropic Alignment Science Blog feed</title>
+    <link>https://alignment.anthropic.com/</link>
+    <description>Unofficial feed of Anthropic's Alignment Science Blog, including both research notes and papers. The listing groups entries by month and year, so RSS dates use the 1st of each publication month at midnight UTC as sorting placeholders. Titles and links belong to Anthropic.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 04 Dec 2026 23:13:26 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <generator>HomemadeRSS</generator>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <atom:link href="https://shkku.github.io/feeds/anthropic-alignment.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Helpful, Honest, and Harmless Robots</title>
+      <link>https://alignment.anthropic.com/2026/hhh-robots/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/hhh-robots/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams</title>
+      <link>https://alignment.anthropic.com/2026/worse-together/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/worse-together/</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Welfare Regard in Multi-Agent Systems</title>
+      <link>https://alignment.anthropic.com/2026/welfare-regard/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/welfare-regard/</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections</title>
+      <link>https://alignment.anthropic.com/2026/neuron-basis-theory/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/neuron-basis-theory/</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications</title>
+      <link>https://alignment.anthropic.com/2026/neuron-basis-applications/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/neuron-basis-applications/</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect</title>
+      <link>https://alignment.anthropic.com/2026/homeopathic-learning/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/homeopathic-learning/</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Training Alignment Auditors via Reinforcement Learning</title>
+      <link>https://alignment.anthropic.com/2026/training-alignment-auditors/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/training-alignment-auditors/</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents</title>
+      <link>https://alignment.anthropic.com/2026/red-teaming-auto-mode/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/red-teaming-auto-mode/</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Reducing Reward Hacking by Localizing Bad Behavior Instead of Penalizing It</title>
+      <link>https://alignment.anthropic.com/2026/graft/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/graft/</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Automated Subtle Emergent Misalignment Research</title>
+      <link>https://alignment.anthropic.com/2026/automated-em-search/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/automated-em-search/</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Anthropic Residency: applications open for established technical leaders</title>
+      <link>https://alignment.anthropic.com/2026/anthropic-residency/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/anthropic-residency/</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>TASTE: Can AI Models Judge AI Safety Research Proposals?</title>
+      <link>https://alignment.anthropic.com/2026/taste/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/taste/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Training a Misaligned Reward Seeker</title>
+      <link>https://alignment.anthropic.com/2026/reward-seeker/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/reward-seeker/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Fine-Tuned Lie Detectors Failed to Generalize</title>
+      <link>https://alignment.anthropic.com/2026/lie-detectors/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/lie-detectors/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Introducing the Conceptual Reasoning Index</title>
+      <link>https://alignment.anthropic.com/2026/conceptual-reasoning-index/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/conceptual-reasoning-index/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Would This Change Your Answer? Evaluating Explanations of LLM Behavior in the Wild with Counterfactual Experiments</title>
+      <link>https://alignment.anthropic.com/2026/chive/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/chive/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Automated Researchers Can Mitigate Well-Characterized Alignment Failures</title>
+      <link>https://alignment.anthropic.com/2026/automated-alignment-researchers/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/automated-alignment-researchers/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Modular Pretraining Enables Access Control</title>
+      <link>https://alignment.anthropic.com/2026/modular-pretraining/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/modular-pretraining/</guid>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Agentic Misalignment in Summer 2026</title>
+      <link>https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/</guid>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Diffuse AI Control on Fuzzy Tasks</title>
+      <link>https://alignment.anthropic.com/2026/diffuse-ai-control/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/diffuse-ai-control/</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Teaching Claude Why</title>
+      <link>https://alignment.anthropic.com/2026/teaching-claude-why/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/teaching-claude-why/</guid>
+      <pubDate>Fri, 01 May 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>SLEIGHT-Bench: Finding Blind Spots in AI Monitors</title>
+      <link>https://alignment.anthropic.com/2026/sleight-bench/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/sleight-bench/</guid>
+      <pubDate>Fri, 01 May 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Model Spec Midtraining: Improving How Alignment Training Generalizes</title>
+      <link>https://alignment.anthropic.com/2026/msm/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/msm/</guid>
+      <pubDate>Fri, 01 May 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Introspection Adapters: Training LLMs to Report Their Learned Behaviors</title>
+      <link>https://alignment.anthropic.com/2026/introspection-adapters/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/introspection-adapters/</guid>
+      <pubDate>Wed, 01 Apr 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Poisoning Fine-tuning Datasets of Constitutional Classifiers</title>
+      <link>https://alignment.anthropic.com/2026/backdooring-classifiers/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/backdooring-classifiers/</guid>
+      <pubDate>Wed, 01 Apr 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Automated Weak-to-Strong Researcher</title>
+      <link>https://alignment.anthropic.com/2026/automated-w2s-researcher/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/automated-w2s-researcher/</guid>
+      <pubDate>Wed, 01 Apr 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>AI Organizations Can Be More Effective but Less Aligned than Individual Agents</title>
+      <link>https://alignment.anthropic.com/2026/ai-organizations/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/ai-organizations/</guid>
+      <pubDate>Wed, 01 Apr 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Measuring and improving coding audit realism with deployment resources</title>
+      <link>https://alignment.anthropic.com/2026/coding-audit-realism/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/coding-audit-realism/</guid>
+      <pubDate>Sun, 01 Mar 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>3 Challenges and 2 Hopes for the Safety of Unsupervised Elicitation</title>
+      <link>https://alignment.anthropic.com/2026/challenges-hopes/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/challenges-hopes/</guid>
+      <pubDate>Sun, 01 Mar 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>A3: An Automated Alignment Agent for Safety Finetuning</title>
+      <link>https://alignment.anthropic.com/2026/automated-alignment-agent/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/automated-alignment-agent/</guid>
+      <pubDate>Sun, 01 Mar 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors</title>
+      <link>https://alignment.anthropic.com/2026/auditbench/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/auditbench/</guid>
+      <pubDate>Sun, 01 Mar 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Abstractive Red-Teaming of Language Model Character</title>
+      <link>https://alignment.anthropic.com/2026/abstractive-red-teaming/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/abstractive-red-teaming/</guid>
+      <pubDate>Sun, 01 Mar 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>The Persona Selection Model: Why AI Assistants might Behave like Humans</title>
+      <link>https://alignment.anthropic.com/2026/psm/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/psm/</guid>
+      <pubDate>Sun, 01 Feb 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>The Hot Mess of AI: How Does Misalignment Scale with Model Intelligence and Task Complexity?</title>
+      <link>https://alignment.anthropic.com/2026/hot-mess-of-ai/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/hot-mess-of-ai/</guid>
+      <pubDate>Sun, 01 Feb 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Petri 2.0: New Scenarios, New Model Comparisons, and Improved Eval-Awareness Mitigations</title>
+      <link>https://alignment.anthropic.com/2026/petri-v2/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/petri-v2/</guid>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Pre-deployment auditing can catch an overt saboteur</title>
+      <link>https://alignment.anthropic.com/2026/auditing-overt-saboteur/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2026/auditing-overt-saboteur/</guid>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs</title>
+      <link>https://alignment.anthropic.com/2025/selective-gradient-masking</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/selective-gradient-masking</guid>
+      <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Bloom: an open source tool for automated behavioral evaluations</title>
+      <link>https://alignment.anthropic.com/2025/bloom-auto-evals/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/bloom-auto-evals/</guid>
+      <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Open Source Replication of the Auditing Game Model Organism</title>
+      <link>https://alignment.anthropic.com/2025/auditing-mo-replication/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/auditing-mo-replication/</guid>
+      <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Anthropic Fellows Program 2026</title>
+      <link>https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/</guid>
+      <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Towards training-time mitigations for alignment faking in RL</title>
+      <link>https://alignment.anthropic.com/2025/alignment-faking-mitigations/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/alignment-faking-mitigations/</guid>
+      <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers</title>
+      <link>https://alignment.anthropic.com/2025/activation-oracles/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/activation-oracles/</guid>
+      <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Strengthening Red Teams: A Modular Scaffold for Control Evaluations</title>
+      <link>https://alignment.anthropic.com/2025/strengthening-red-teams/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/strengthening-red-teams/</guid>
+      <pubDate>Sat, 01 Nov 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Evaluating honesty and lie detection techniques on a diverse suite dishonest models</title>
+      <link>https://alignment.anthropic.com/2025/honesty-elicitation/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/honesty-elicitation/</guid>
+      <pubDate>Sat, 01 Nov 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Training fails to elicit subtle reasoning in current language models</title>
+      <link>https://alignment.anthropic.com/2025/subtle-reasoning/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/subtle-reasoning/</guid>
+      <pubDate>Wed, 01 Oct 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Stress-testing model specs reveals character differences among language models</title>
+      <link>https://alignment.anthropic.com/2025/stress-testing-model-specs/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/stress-testing-model-specs/</guid>
+      <pubDate>Wed, 01 Oct 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Anthropic's Pilot Sabotage Risk Report</title>
+      <link>https://alignment.anthropic.com/2025/sabotage-risk-report/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/sabotage-risk-report/</guid>
+      <pubDate>Wed, 01 Oct 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Petri: An open-source auditing tool to accelerate AI safety research</title>
+      <link>https://alignment.anthropic.com/2025/petri/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/petri/</guid>
+      <pubDate>Wed, 01 Oct 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Inoculation Prompting: Instructing LLMs to misbehave at train-time improves test-time alignment</title>
+      <link>https://alignment.anthropic.com/2025/inoculation-prompting/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/inoculation-prompting/</guid>
+      <pubDate>Wed, 01 Oct 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Believe It or Not: How Deeply do LLMs Believe Implanted Facts?</title>
+      <link>https://alignment.anthropic.com/2025/believe-it-or-not/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/believe-it-or-not/</guid>
+      <pubDate>Wed, 01 Oct 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Enhancing Model Safety through Pretraining Data Filtering</title>
+      <link>https://alignment.anthropic.com/2025/pretraining-data-filtering/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/pretraining-data-filtering/</guid>
+      <pubDate>Fri, 01 Aug 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Findings from a Pilot Anthropic–OpenAI Alignment Evaluation Exercise</title>
+      <link>https://alignment.anthropic.com/2025/openai-findings/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/openai-findings/</guid>
+      <pubDate>Fri, 01 Aug 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Subliminal Learning: Language Models Transmit Behavioral Traits via Hidden Signals in Data</title>
+      <link>https://alignment.anthropic.com/2025/subliminal-learning/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/subliminal-learning/</guid>
+      <pubDate>Tue, 01 Jul 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Inverse Scaling in Test-Time Compute</title>
+      <link>https://alignment.anthropic.com/2025/inverse-scaling/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/inverse-scaling/</guid>
+      <pubDate>Tue, 01 Jul 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Building and evaluating alignment auditing agents</title>
+      <link>https://alignment.anthropic.com/2025/automated-auditing/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/automated-auditing/</guid>
+      <pubDate>Tue, 01 Jul 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Why Do Some Language Models Fake Alignment While Others Don't?</title>
+      <link>https://arxiv.org/abs/2506.18032</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2506.18032</guid>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Unsupervised Elicitation</title>
+      <link>https://alignment.anthropic.com/2025/unsupervised-elicitation/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/unsupervised-elicitation/</guid>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Model-Internals Classifiers</title>
+      <link>https://alignment.anthropic.com/2025/cheap-monitors/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/cheap-monitors/</guid>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Reasoning Models Don't Always Say What They Think</title>
+      <link>https://www.anthropic.com/research/reasoning-models-dont-say-think</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/reasoning-models-dont-say-think</guid>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Publicly Releasing CoT Faithfulness Evaluations</title>
+      <link>https://drive.google.com/drive/folders/1l0pkcZxvFwMtczst_hhiCC44v-IiODlY?usp=sharing</link>
+      <guid isPermaLink="true">https://drive.google.com/drive/folders/1l0pkcZxvFwMtczst_hhiCC44v-IiODlY?usp=sharing</guid>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Modifying LLM Beliefs with Synthetic Document Finetuning</title>
+      <link>https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/</guid>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Putting up Bumpers</title>
+      <link>https://alignment.anthropic.com/2025/bumpers/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/bumpers/</guid>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Alignment Faking Revisited: Improved Classifiers and Open Source Extensions</title>
+      <link>https://alignment.anthropic.com/2025/alignment-faking-revisited/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/alignment-faking-revisited/</guid>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Auditing Language Models for Hidden Objectives</title>
+      <link>https://www.anthropic.com/research/auditing-hidden-objectives</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/auditing-hidden-objectives</guid>
+      <pubDate>Sat, 01 Mar 2025 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Do reasoning models use their scratchpad like we do? Evidence from distilling paraphrases</title>
+      <link>https://alignment.anthropic.com/2025/distill-paraphrases/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/distill-paraphrases/</guid>
+      <pubDate>Sat, 01 Mar 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Automated Researchers Can Subtly Sandbag</title>
+      <link>https://alignment.anthropic.com/2025/automated-researchers-sandbag/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/automated-researchers-sandbag/</guid>
+      <pubDate>Sat, 01 Mar 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Forecasting Rare Language Model Behaviors</title>
+      <link>https://www.anthropic.com/research/forecasting-rare-behaviors</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/forecasting-rare-behaviors</guid>
+      <pubDate>Sat, 01 Feb 2025 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming</title>
+      <link>https://www.anthropic.com/research/constitutional-classifiers</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/constitutional-classifiers</guid>
+      <pubDate>Sat, 01 Feb 2025 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Won't vs. Can't: Sandbagging-like Behavior from Claude Models</title>
+      <link>https://alignment.anthropic.com/2025/wont-vs-cant/</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/wont-vs-cant/</guid>
+      <pubDate>Sat, 01 Feb 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Monitoring Computer Use via Hierarchical Summarization</title>
+      <link>https://alignment.anthropic.com/2025/summarization-for-monitoring/index.html</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/summarization-for-monitoring/index.html</guid>
+      <pubDate>Sat, 01 Feb 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Introducing Anthropic's Safeguards Research Team</title>
+      <link>https://alignment.anthropic.com/2025/introducing-safeguards-research-team/index.html</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/introducing-safeguards-research-team/index.html</guid>
+      <pubDate>Sat, 01 Feb 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Training on Documents about Reward Hacking Induces Reward Hacking</title>
+      <link>https://alignment.anthropic.com/2025/reward-hacking-ooc/index.html</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/reward-hacking-ooc/index.html</guid>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Recommendations for Technical AI Safety Research Directions</title>
+      <link>https://alignment.anthropic.com/2025/recommended-directions/index.html</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2025/recommended-directions/index.html</guid>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Alignment Faking in Large Language Models</title>
+      <link>https://www.anthropic.com/research/alignment-faking</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/alignment-faking</guid>
+      <pubDate>Sun, 01 Dec 2024 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>A Toy Evaluation of Inference Code Tampering</title>
+      <link>https://alignment.anthropic.com/2024/rogue-eval/index.html</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2024/rogue-eval/index.html</guid>
+      <pubDate>Sun, 01 Dec 2024 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>How to Replicate and Extend our Alignment Faking Demo</title>
+      <link>https://alignment.anthropic.com/2024/how-to-alignment-faking/index.html</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2024/how-to-alignment-faking/index.html</guid>
+      <pubDate>Sun, 01 Dec 2024 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Introducing the Anthropic Fellows Program for AI Safety Research</title>
+      <link>https://alignment.anthropic.com/2024/anthropic-fellows-program/index.html</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2024/anthropic-fellows-program/index.html</guid>
+      <pubDate>Sun, 01 Dec 2024 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Rapid Response: Mitigating LLM Jailbreaks with a Few Examples</title>
+      <link>https://arxiv.org/abs/2411.07494</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2411.07494</guid>
+      <pubDate>Fri, 01 Nov 2024 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Three Sketches of ASL-4 Safety Case Components</title>
+      <link>https://alignment.anthropic.com/2024/safety-cases/index.html</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/2024/safety-cases/index.html</guid>
+      <pubDate>Fri, 01 Nov 2024 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Sabotage Evaluations for Frontier Models</title>
+      <link>https://www.anthropic.com/research/sabotage-evaluations</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/sabotage-evaluations</guid>
+      <pubDate>Tue, 01 Oct 2024 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models</title>
+      <link>https://www.anthropic.com/research/reward-tampering</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/reward-tampering</guid>
+      <pubDate>Sat, 01 Jun 2024 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Simple Probes can Catch Sleeper Agents</title>
+      <link>https://www.anthropic.com/research/probes-catch-sleeper-agents</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/probes-catch-sleeper-agents</guid>
+      <pubDate>Mon, 01 Apr 2024 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Many-shot Jailbreaking</title>
+      <link>https://www.anthropic.com/research/many-shot-jailbreaking</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/many-shot-jailbreaking</guid>
+      <pubDate>Mon, 01 Apr 2024 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training</title>
+      <link>https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training</guid>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Towards Understanding Sycophancy in Language Models</title>
+      <link>https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models</guid>
+      <pubDate>Sun, 01 Oct 2023 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Specific versus General Principles for Constitutional AI</title>
+      <link>https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai</guid>
+      <pubDate>Sun, 01 Oct 2023 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Studying Large Language Model Generalization with Influence Functions</title>
+      <link>https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions</guid>
+      <pubDate>Tue, 01 Aug 2023 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Tracing Model Outputs to the Training Data</title>
+      <link>https://www.anthropic.com/research/influence-functions</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/influence-functions</guid>
+      <pubDate>Tue, 01 Aug 2023 00:00:00 GMT</pubDate>
+      <category>Note</category>
+    </item>
+    <item>
+      <title>Question Decomposition Improves the Faithfulness of Model-Generated Reasoning</title>
+      <link>https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning</guid>
+      <pubDate>Sat, 01 Jul 2023 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Measuring Faithfulness in Chain-of-Thought Reasoning</title>
+      <link>https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning</guid>
+      <pubDate>Sat, 01 Jul 2023 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Discovering Language Model Behaviors with Model-Written Evaluations</title>
+      <link>https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations</guid>
+      <pubDate>Thu, 01 Dec 2022 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Constitutional AI: Harmlessness from AI Feedback</title>
+      <link>https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback</guid>
+      <pubDate>Thu, 01 Dec 2022 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Measuring Progress on Scalable Oversight for Large Language Models</title>
+      <link>https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models</guid>
+      <pubDate>Tue, 01 Nov 2022 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Language Models (Mostly) Know What They Know</title>
+      <link>https://www.anthropic.com/research/language-models-mostly-know-what-they-know</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/language-models-mostly-know-what-they-know</guid>
+      <pubDate>Fri, 01 Jul 2022 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+    <item>
+      <title>Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback</title>
+      <link>https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback</guid>
+      <pubDate>Fri, 01 Apr 2022 00:00:00 GMT</pubDate>
+      <category>Paper</category>
+    </item>
+  </channel>
+</rss>

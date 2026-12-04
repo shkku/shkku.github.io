@@ -334,12 +334,57 @@ def collect_levin(source: dict, fetch_page=fetch) -> list[Item]:
     return sorted(items.values(), key=item_sort_key, reverse=True)
 
 
+def collect_anthropic_alignment(source: dict, fetch_page=fetch) -> list[Item]:
+    """Anthropic's Alignment Science Blog groups note/paper links under month headings."""
+    base_url = http_url(source["source_url"])
+    soup = BeautifulSoup(fetch_page(base_url), "html.parser")
+    toc = soup.select_one(".toc")
+    if toc is None:
+        raise ValueError("Alignment Science Blog .toc container is missing")
+    items: dict[str, Item] = {}
+    current_date: datetime | None = None
+    for node in toc.children:
+        name = getattr(node, "name", None)
+        if not name:
+            continue
+        classes = set(node.get("class", []))
+        if name == "div" and "date" in classes:
+            current_date = datetime.strptime(
+                node.get_text(" ", strip=True), "%B %Y"
+            ).replace(tzinfo=timezone.utc)
+            continue
+        if name != "a":
+            continue
+        if current_date is None:
+            raise ValueError("Alignment Science Blog entry appeared before any month heading")
+        href = node.get("href")
+        title_node = node.select_one("h3")
+        if not href or title_node is None:
+            raise ValueError("Incomplete Alignment Science Blog entry")
+        title = " ".join(title_node.get_text(" ", strip=True).split())
+        if not title:
+            raise ValueError("Empty Alignment Science Blog title")
+        url = http_url(urljoin(base_url, href))
+        categories = tuple(
+            label for cls, label in (("paper", "Paper"), ("note", "Note")) if cls in classes
+        )
+        item = Item(title, url, current_date, categories)
+        if url in items and items[url] != item:
+            raise ValueError(f"Conflicting Alignment Science Blog entry: {url}")
+        items[url] = item
+    if not items:
+        raise ValueError("No Alignment Science Blog entries found")
+    return sorted(items.values(), key=item_sort_key, reverse=True)
+
+
 def collect(source: dict, fetch_page=None) -> list[Item]:
     kind = source.get("kind", "html_listing")
     if kind == "html_listing":
         return collect_html(source, fetch_page or fetch)
     if kind == "after42_research":
         return collect_after42(source, fetch_page or fetch)
+    if kind == "anthropic_alignment":
+        return collect_anthropic_alignment(source, fetch_page or fetch)
     if kind == "pattern":
         return collect_pattern(source, fetch_page or fetch_json)
     if kind == "levin_publications":
