@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>DeepMind Institute essays feed</title>
+    <link>https://institute.deepmind.com/essays/</link>
+    <description>Unofficial feed of essays published by the DeepMind Institute across all categories. Titles, dates, categories and links belong to the DeepMind Institute.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 05 Dec 2026 00:16:15 GMT</lastBuildDate>
+    <ttl>360</ttl>
+    <generator>HomemadeRSS</generator>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+    <atom:link href="https://shkku.github.io/feeds/deepmind-institute.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What comes after AGI?</title>
+      <link>https://institute.deepmind.com/essays/what-comes-after-agi/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/what-comes-after-agi/</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <category>AI development</category>
+    </item>
+    <item>
+      <title>Consider the agent: Pity, persuasion and selection in an emerging AI ecology</title>
+      <link>https://institute.deepmind.com/essays/consider-the-agent/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/consider-the-agent/</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Ethics, philosophy and society</category>
+    </item>
+    <item>
+      <title>What is work for? Human wellbeing and the value of work in the AGI era</title>
+      <link>https://institute.deepmind.com/essays/what-is-work-for-human-wellbeing-and-the-value-of-work-in-the-agi-era/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/what-is-work-for-human-wellbeing-and-the-value-of-work-in-the-agi-era/</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Ethics, philosophy and society</category>
+    </item>
+    <item>
+      <title>The Economics of Intelligence: How and when does AGI lead to economic transformation?</title>
+      <link>https://institute.deepmind.com/essays/the-economics-of-intelligence/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/the-economics-of-intelligence/</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Economics</category>
+    </item>
+    <item>
+      <title>Bending the Curve of Discovery: AI in Science Today and Tomorrow</title>
+      <link>https://institute.deepmind.com/essays/bending-the-curve-of-discovery-ai-in-science-today-and-tomorrow/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/bending-the-curve-of-discovery-ai-in-science-today-and-tomorrow/</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Science and mathematics</category>
+    </item>
+    <item>
+      <title>Cheaters and whistleblowers in the agent swarm</title>
+      <link>https://institute.deepmind.com/essays/cheaters-and-whistleblowers-in-the-agent-swarm/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/cheaters-and-whistleblowers-in-the-agent-swarm/</guid>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
+      <category>Safety</category>
+    </item>
+    <item>
+      <title>Artificial symbiotic intelligence: Agents, AGI and the orchestration of many minds</title>
+      <link>https://institute.deepmind.com/essays/artificial-symbiotic-intelligence/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/artificial-symbiotic-intelligence/</guid>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
+      <category>Ethics, philosophy and society</category>
+    </item>
+    <item>
+      <title>The case for reasoning transparency</title>
+      <link>https://institute.deepmind.com/essays/the-case-for-reasoning-transparency/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/the-case-for-reasoning-transparency/</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+      <category>Safety</category>
+    </item>
+    <item>
+      <title>The case for global benefit from AI</title>
+      <link>https://institute.deepmind.com/essays/the-case-for-global-benefit-from-ai/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/the-case-for-global-benefit-from-ai/</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+      <category>Ethics, philosophy and society</category>
+    </item>
+    <item>
+      <title>Principles for a new utopianism</title>
+      <link>https://institute.deepmind.com/essays/principles-for-a-new-utopianism/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/principles-for-a-new-utopianism/</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+      <category>Ethics, philosophy and society</category>
+    </item>
+    <item>
+      <title>Introducing the DeepMind Institute</title>
+      <link>https://institute.deepmind.com/essays/introducing-the-deepmind-institute/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/introducing-the-deepmind-institute/</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+      <category>Essay</category>
+    </item>
+    <item>
+      <title>Economic policy for AGI</title>
+      <link>https://institute.deepmind.com/essays/economic-policy-for-agi/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/economic-policy-for-agi/</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+      <category>Economics</category>
+    </item>
+    <item>
+      <title>A framework for frontier AI and the dawning of a new age</title>
+      <link>https://institute.deepmind.com/essays/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age/</link>
+      <guid isPermaLink="true">https://institute.deepmind.com/essays/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age/</guid>
+      <pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate>
+      <category>Policy and governance</category>
+    </item>
+  </channel>
+</rss>

@@ -64,5 +64,16 @@
     "status": "ok",
     "last_successful": "2026-12-04T23:13:26+00:00",
     "items": 95
+  },
+  {
+    "id": "deepmind-institute",
+    "title": "DeepMind Institute essays feed",
+    "source_url": "https://institute.deepmind.com/essays/",
+    "description": "Unofficial feed of essays published by the DeepMind Institute across all categories. Titles, dates, categories and links belong to the DeepMind Institute.",
+    "url": "/feeds/deepmind-institute.xml",
+    "last_checked": "2026-12-05T00:16:15+00:00",
+    "status": "ok",
+    "last_successful": "2026-12-05T00:16:15+00:00",
+    "items": 13
   }
 ]

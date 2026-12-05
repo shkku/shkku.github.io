@@ -126,11 +126,16 @@ def collect_html(source: dict, fetch_page=fetch) -> list[Item]:
             link = card.select_one(selectors["link"])
             if not title or not date or not link or not link.get("href"):
                 raise ValueError(f"Incomplete research card at {current}")
-            title_text = title.get_text(" ", strip=True)
+            title_text = " ".join(title.get_text(" ", strip=True).split())
             if not title_text:
                 raise ValueError(f"Empty research title at {current}")
+            date_attr = source.get("date_attr")
+            date_text = (
+                (date.get(date_attr) or "").strip()
+                if date_attr else date.get_text(" ", strip=True)
+            )
             published = datetime.strptime(
-                date.get_text(" ", strip=True), source["date_format"]
+                date_text, source["date_format"]
             ).replace(tzinfo=timezone.utc)
             url = http_url(urljoin(current, link["href"]))
             categories = tuple(dict.fromkeys(
@@ -142,14 +147,20 @@ def collect_html(source: dict, fetch_page=fetch) -> list[Item]:
             if url in items and items[url] != item:
                 raise ValueError(f"Conflicting duplicate article: {url}")
             items[url] = item
-        next_link = soup.select_one(selectors["next"])
+        next_link = soup.select_one(selectors["next"]) if selectors.get("next") else None
         if not next_link:
             return sorted(items.values(), key=lambda i: (i.published, i.url), reverse=True)
         if not next_link.get("href"):
             raise ValueError("Pagination link has no href")
         current = http_url(urljoin(current, next_link["href"]))
         parts = urlsplit(current)
-        if (parts.scheme, parts.netloc, parts.path) != (origin.scheme, origin.netloc, origin.path):
+        next_path_pattern = source.get("next_path_pattern")
+        same_origin = (parts.scheme, parts.netloc) == (origin.scheme, origin.netloc)
+        valid_path = (
+            bool(re.fullmatch(next_path_pattern, parts.path))
+            if next_path_pattern else parts.path == origin.path
+        )
+        if not same_origin or not valid_path:
             raise ValueError(f"Pagination left the source listing: {current}")
     raise ValueError("Pagination exceeded 50 pages")
 

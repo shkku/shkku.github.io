@@ -9,6 +9,7 @@ This repository serves both the normal Hugo blog and independent RSS feeds throu
 - David Krakauer papers: <https://shkku.github.io/feeds/david-krakauer-papers.xml>
 - After42 research: <https://shkku.github.io/feeds/after42-research.xml>
 - Anthropic Alignment Science Blog: <https://shkku.github.io/feeds/anthropic-alignment.xml>
+- DeepMind Institute essays: <https://shkku.github.io/feeds/deepmind-institute.xml>
 - Blog: <https://shkku.github.io/blog/>
 - Blog RSS: <https://shkku.github.io/blog/index.xml>
 
@@ -42,7 +43,7 @@ GitHub may delay scheduled runs, and [automatically disables schedules in public
    }
    ```
 
-   `category` is an optional selector within each item. Date text must match Python's `datetime.strptime` format (English month names for `%B` in the GitHub runner). The scraper reads the element's text, not its `datetime` attribute. Date-only publications use midnight UTC. Pagination must remain on the same host, scheme and listing path; query parameters may change. The limit is 50 pages per source.
+   `category` is an optional selector within each item. Date text must match Python's `datetime.strptime` format (English month names for `%B` in the GitHub runner); set optional `date_attr` (such as `"datetime"`) to read an attribute instead of element text. Date-only publications use midnight UTC. Pagination must remain on the same host, scheme and listing path (query parameters may change), or match an explicit `next_path_pattern` regex on the same host and scheme. The limit is 50 pages per source.
 3. Run the local commands below and inspect the resulting XML. Include a fixture and a test for the new source's structure.
 4. Commit the configuration, generated initial XML, generated catalog, and any scraper/test changes, then push to `main`. The new feed appears on `/feeds/` automatically at `/feeds/another-research-site.xml`.
 
@@ -107,6 +108,12 @@ The feed is unofficial, and all titles, links and dates belong to After42. Entri
 The listing groups entries under month-and-year headings without day-of-month precision, so RSS `pubDate` values use the 1st of each publication month at midnight UTC as sorting placeholders. Ordering within the same month does not imply a known publication sequence. The initial live scrape on 2026-12-05 returned 95 unique entries (74 notes and 21 papers).
 
 The feed is unofficial, and all titles, links and dates belong to Anthropic. Entries use the original article URL as their RSS GUID.
+
+## DeepMind Institute scope
+
+`deepmind-institute.xml` follows the paginated essays listing on <https://institute.deepmind.com/essays/> across all categories (`AI development`, `Economics`, `Ethics, philosophy and society`, `Policy and governance`, `Safety`, `Science and mathematics`, and `Essay`), following `/essays/page/<n>/` pagination links via `next_path_pattern`. Publication dates are read from each card's ISO `time.date[datetime]` attribute at midnight UTC. The initial live scrape on 2026-12-05 returned 13 unique essays across two pages.
+
+The feed is unofficial, and all titles, dates, categories and links belong to the DeepMind Institute. Entries use the original essay URL as their RSS GUID.
 
 ## Keep blogging
 

@@ -59,5 +59,22 @@
     "title": "Anthropic Alignment Science Blog feed",
     "description": "Unofficial feed of Anthropic's Alignment Science Blog, including both research notes and papers. The listing groups entries by month and year, so RSS dates use the 1st of each publication month at midnight UTC as sorting placeholders. Titles and links belong to Anthropic.",
     "source_url": "https://alignment.anthropic.com/"
+  },
+  {
+    "id": "deepmind-institute",
+    "title": "DeepMind Institute essays feed",
+    "description": "Unofficial feed of essays published by the DeepMind Institute across all categories. Titles, dates, categories and links belong to the DeepMind Institute.",
+    "source_url": "https://institute.deepmind.com/essays/",
+    "date_format": "%Y-%m-%d",
+    "date_attr": "datetime",
+    "next_path_pattern": "^/essays/page/[0-9]+/$",
+    "selectors": {
+      "item": "section.listing-content dmi-card",
+      "title": "h2.title",
+      "date": "time.date",
+      "link": "a[href]",
+      "category": "dmi-badge",
+      "next": "nav.abc-pagination a.control.next"
+    }
   }
 ]
